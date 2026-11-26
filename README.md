@@ -23,7 +23,7 @@ I'm a **Full Stack Developer** specializing in **MERN stack development** with a
 * Strengthening my **JavScript** fundamentals and **React architecture** to build better-structured and more scalable applications
 * Improving my backend development skills with **Node.js and Express.js**, focusing on modular structure and maintainable APIs
 * Exploring **AI-powered web development** by integrating AI APIs into practical projects
-* Currently learning **PostgreSQL** while continuously improving my skills in responsive design, application performance, and building scalable web applications.
+* Currently learning **PostgreSQL** while improving my skills in responsive design and application performance
 
 
 ##  Technologies I Work With
