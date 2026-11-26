@@ -20,10 +20,10 @@ I'm a **Full Stack Developer** specializing in **MERN stack development** with a
 ## Current Activities
 
 * Continuously improving my **Next.js** and **TypeScript** skills to build modern and maintainable web applications
-* Strengthening my **JavaScript** fundamentals and **React architecture** to build better-structured and more scalable applications
+* Strengthening my **JavScript** fundamentals and **React architecture** to build better-structured and more scalable applications
 * Improving my backend development skills with **Node.js and Express.js**, focusing on modular structure and maintainable APIs
 * Exploring **AI-powered web development** by integrating AI APIs into practical projects
-* Exploring **NestJS** while improving my skills in responsive design and application performance
+* Currently learning **PostgreSQL** while continuously improving my skills in responsive design, application performance, and building scalable web applications.
 
 
 ##  Technologies I Work With
