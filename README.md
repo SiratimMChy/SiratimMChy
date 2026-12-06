@@ -35,7 +35,7 @@ I'm a **Full Stack Developer** with a strong foundation in Computer Science and 
 <br/>
 
 ### ⚙️ Backend & Tools
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,firebase,git,github,postman,figma,vscode&perline=10" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,postgresql,firebase,git,github,postman,figma,vscode&perline=11" />
 
 <br/>
 
