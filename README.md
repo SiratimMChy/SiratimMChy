@@ -10,10 +10,9 @@
 
 ---
 
-
 ## About Me
 
-I'm a **Full Stack Developer** specializing in **MERN stack development** with a strong foundation in Computer Science. As a **CSE graduate**, I'm passionate about building responsive, user-friendly web applications with clean, maintainable code and well-structured architecture. I'm always looking to improve my skills through hands-on projects and exploring new technologies. I'm currently seeking **internship or junior developer opportunities** where I can collaborate with experienced developers, contribute to real-world projects, and grow as a software engineer.
+I'm a **Full Stack Developer** with a strong foundation in Computer Science and experience in **MERN stack development**. As a **CSE graduate**, I'm passionate about building responsive, user-friendly, and scalable web applications with clean, maintainable code and well-structured architecture. Alongside development, I have practical experience with **manual and API testing** through my projects and an interest in software quality assurance. I'm also exploring **AI/ML integration** to build scalable, AI-powered web applications. I'm always looking to improve my skills through hands-on projects and exploring new technologies.
 
 
 
