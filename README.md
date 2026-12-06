@@ -1,5 +1,5 @@
 <p align="center">
-   <img src="https://raw.githubusercontent.com/SiratimMChy/SiratimMChy/main/cover1.png" alt="Siratim Banner" width="100%" />
+   <img src="https://raw.githubusercontent.com/SiratimMChy/SiratimMChy/main/cover3.png" alt="Siratim Banner" width="100%" />
 </p>
 
 <p align="center">
