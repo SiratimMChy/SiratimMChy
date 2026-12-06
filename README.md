@@ -18,11 +18,11 @@ I'm a **Full Stack Developer** with a strong foundation in Computer Science and 
 
 ## Current Activities
 
-* Continuously improving my **Next.js** and **TypeScript** skills to build modern and maintainable web applications
-* Strengthening my **JavScript** fundamentals and **React architecture** to build better-structured and more scalable applications
-* Improving my backend development skills with **Node.js and Express.js**, focusing on modular structure and maintainable APIs
-* Exploring **AI-powered web development** by integrating AI APIs into practical projects
-* Currently learning **PostgreSQL** while improving my skills in responsive design and application performance
+* Continuously improving my **Next.js** and **TypeScript** skills to build modern and maintainable web applications.
+* Strengthening my **JavaScript fundamentals** and **React architecture** to develop better-structured applications.
+* Improving my backend development skills with **Node.js, Express.js, and PostgreSQL**, focusing on modular and maintainable APIs.
+* Practicing **Manual Testing and API Testing** while developing my understanding of software quality assurance.
+* Exploring **AI/ML integration** to build scalable, AI-powered web applications.
 
 
 ##  Technologies I Work With
